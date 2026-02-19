@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Alfabeto Mágico",
+  "description": "Um aplicativo educacional interativo projetado para ajudar crianças a aprender a ler e escrever através de jogos, reconhecimento de voz e conversas com uma IA amigável.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
